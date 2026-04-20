@@ -1,0 +1,37 @@
+[
+  {
+    "id": 4,
+    "title": "Protop tip korporativnogo sayta",
+    "description": "Polnofunkcionalny sayt dlya kompanii s opisaniem uslug, primerami keysov i formoy obratnoy svyazi",
+    "image": "https://placehold.co/400x300/6366f1/white?text=Project",
+    "link": "project1.html"
+  },
+  {
+    "id": 1776653899218,
+    "title": "Novy proekt",
+    "description": "Opisanie proekta",
+    "image": "https://placehold.co/400x300/6366f1/white?text=Project",
+    "link": "project2.html"
+  },
+  {
+    "id": 1776656622596,
+    "title": "Работа с гедреди ",
+    "description": "Сделано ттттт",
+    "image": "https://photo_2025-10-26_23-40-52.jpg",
+    "link": "project3.html"
+  },
+  {
+    "id": 1776657011242,
+    "title": "Protop tip portfolio dizaynera",
+    "description": "фывфыв",
+    "image": "https://placehold.co/400x300/6366f1/white?text=Project",
+    "link": "project4.html"
+  },
+  {
+    "id": 1776665305239,
+    "title": "Работа с гедреди ",
+    "description": "Крутяк",
+    "image": "https://placehold.co/400x300/6366f1/white?text=Project",
+    "link": "project2.html"
+  }
+]
